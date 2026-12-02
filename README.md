@@ -4,8 +4,8 @@ A deterministic English draughts entry for tiny-checkers-01-run-20261201.
 Python 3.13 standard library only. Run `python3.13 -P -s main.py` with
 `MAKEFUN_ENV_URL` supplied by the competition harness.
 
-The entire engine is in main.py, including its zlib/base85 source payload and
-unpacker. It reads no other repository file, uses no random numbers, calls no
+The entire engine is in main.py, including its official makefun-compress/v1
+LZMA source payload and unpacker. It reads no other repository file, uses no random numbers, calls no
 model, and never reads a clock or changes search according to timing.
 
 Rules: compulsory forward captures by men; short kings; complete multi-jumps;
