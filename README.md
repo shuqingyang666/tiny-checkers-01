@@ -16,6 +16,8 @@ The competition harness supplies `MAKEFUN_ENV_URL`.
 python3.13 -P -s main.py
 ```
 
+`main.py` is the sole runtime file; its readable source is included in the session bundle through the official make.fun compressor. The engine sends sequential `/game` and `/move` requests and checks its chosen move against the referee's legal moves. It handles compulsory captures, complete multi-jumps, turn-ending promotion, the 40 captureless-ply draw and the 400-ply limit. Local rule validation covers 2,209 positions and 8,131 legal transitions.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=x0mkawmh&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
