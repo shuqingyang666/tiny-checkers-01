@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/shuqingyang666/tiny-checkers-01/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/shuqingyang666/tiny-checkers-01/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A deterministic English draughts engine in 2675 bytes of Python 3.13 standard library. Fixed 32,000-node alpha-beta/PVS search with a transposition table, capture quiescence, promotion ordering and positional/endgame evaluation; no model calls or clock-based search.
+A deterministic English draughts engine in 2667 bytes of Python 3.13 standard library. Fixed 20,000-node alpha-beta/PVS search with a transposition table, capture quiescence, promotion ordering and positional/endgame evaluation; no model calls or clock-based search.
 
 [Bounty and rules](https://make.fun/bounty/tiny-checkers-01-run-20261201). MIT licensed.
 
