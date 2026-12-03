@@ -1,26 +1,21 @@
-# Tiny Draughts
+# tiny-checkers-01
 
-A deterministic English draughts entry for tiny-checkers-01-run-20261201.
-Python 3.13 standard library only. Run `python3.13 -P -s main.py` with
-`MAKEFUN_ENV_URL` supplied by the competition harness.
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/shuqingyang666/tiny-checkers-01/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/shuqingyang666/tiny-checkers-01/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-The entire engine is in main.py, including its official makefun-compress/v1
-LZMA source payload and unpacker. It reads no other repository file, uses no random numbers, calls no
-model, and never reads a clock or changes search according to timing.
+A deterministic English draughts engine in 2675 bytes of Python 3.13 standard library. Fixed 32,000-node alpha-beta/PVS search with a transposition table, capture quiescence, promotion ordering and positional/endgame evaluation; no model calls or clock-based search.
 
-Rules: compulsory forward captures by men; short kings; complete multi-jumps;
-crowning ends the move; no-capture draw at 40 ply; total-ply draw at 400 with
-the official adjudication precedence. No repetition draw.
+[Bounty and rules](https://make.fun/bounty/tiny-checkers-01-run-20261201). MIT licensed.
 
-Search: deterministic iterative deepening negamax, alpha-beta/PVS, transposition
-table keyed by board/turn/draw counters, capture quiescence, verified late quiet
-reductions, killer/history ordering and promotion/capture bonuses. Each move
-has a fixed 32,000-node budget; only complete iterations are played. A sole
-legal move is returned immediately. Evaluation combines men=100, kings=130,
-advancement, center, edge/back-rank terms and endgame conversion terms.
+## Run it
 
-Use the official unmodified kit to grade:
-`node cli/makefun.mjs grade-local --kit . --bot <this-directory> --driver process --worktree`
+The competition harness supplies `MAKEFUN_ENV_URL`.
 
-MIT license. The accompanying external report contains the actual local
-scores, test evidence and transcript/bundle validation results.
+```sh
+python3.13 -P -s main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=x0mkawmh&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
